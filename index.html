@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darshan R | Portfolio | Software Engineer & Full-Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Darshan R, a passionate Software Engineer and Full-Stack Developer based in Coimbatore, Tamil Nadu. Explore projects, skills, and experience.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-theme">
+  <!-- Dynamic Gradient Background Grid -->
+  <div class="bg-grid-overlay"></div>
+  <div class="glow-effect glow-1"></div>
+  <div class="glow-effect glow-2"></div>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-accent">&lt;</span>Darshan<span class="logo-accent"> /&gt;</span>
+      </a>
+      
+      <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+        <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle menu">
+          <i data-lucide="menu" class="open-icon"></i>
+          <i data-lucide="x" class="close-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section section-padding">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-subtitle">Hello World, I'm</span>
+          <h1 class="hero-title">Darshan R</h1>
+          <h2 class="hero-tagline">Software Engineer & <span class="gradient-text">Full-Stack Developer</span></h2>
+          <p class="hero-description">
+            A results-oriented developer specializing in building efficient full-stack solutions with Python, Django, Java, and MySQL. Passionate about leveraging cutting-edge AI technologies and web patterns to build responsive, user-friendly applications.
+          </p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Let's Connect</span>
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/DarshanR8541" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/darshan-r-b15450289/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="mailto:darshanr4541@gmail.com" class="social-link" title="Email">
+              <i data-lucide="mail"></i>
+            </a>
+            <a href="tel:9363092569" class="social-link" title="Phone">
+              <i data-lucide="phone"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <div class="hero-image-border">
+            <div class="hero-image-container">
+              <img src="darshan.jpg" alt="Darshan R Portrait" class="hero-profile-pic">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <a href="#about" aria-label="Scroll down">
+          <div class="mouse-icon">
+            <div class="mouse-wheel"></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">About Me</h2>
+          <div class="section-underline"></div>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-info-card glass-card">
+            <h3 class="card-subtitle">My Journey</h3>
+            <p>
+              I am a Computer Science & Engineering graduate from Coimbatore, Tamil Nadu, driven by a deep curiosity for building software. I love analyzing problems and converting them into elegant code. My technical focus ranges from core system programming in Java and Python to web systems using modern frameworks.
+            </p>
+            <p>
+              Whether it's building secure role-based portals or engineering AI-driven recommendation tools, I enjoy taking projects from conceptual design through backend setup to sleek, accessible frontends.
+            </p>
+            <div class="personal-details-grid">
+              <div class="detail-item">
+                <i data-lucide="map-pin"></i>
+                <div>
+                  <span class="detail-label">Location</span>
+                  <span class="detail-val">Coimbatore, India</span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i data-lucide="mail"></i>
+                <div>
+                  <span class="detail-label">Email</span>
+                  <span class="detail-val"><a href="mailto:darshanr4541@gmail.com">darshanr4541@gmail.com</a></span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i data-lucide="phone"></i>
+                <div>
+                  <span class="detail-label">Phone</span>
+                  <span class="detail-val"><a href="tel:9363092569">+91 9363092569</a></span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i data-lucide="briefcase"></i>
+                <div>
+                  <span class="detail-label">Availability</span>
+                  <span class="detail-val">Open for Opportunities</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="education-card glass-card">
+            <h3 class="card-subtitle">Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-date">2021 - 2025</span>
+                  <h4 class="timeline-title">B.E. in Computer Science and Engineering</h4>
+                </div>
+                <p class="timeline-institution">Dr. N.G.P. Institute of Technology</p>
+                <div class="timeline-score-badge">CGPA: 6.79</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-date">Completed 2023</span>
+                  <h4 class="timeline-title">Higher Secondary Certificate (HSC)</h4>
+                </div>
+                <p class="timeline-institution">Sri Ranganathar Matriculation Hr. Sec. School</p>
+                <div class="timeline-score-badge">Percentage: 60%</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-date">Completed 2021</span>
+                  <h4 class="timeline-title">Secondary School Leaving Certificate (SSLC)</h4>
+                </div>
+                <p class="timeline-institution">Sri Ranganathar Matriculation Hr. Sec. School</p>
+                <div class="timeline-score-badge">Percentage: 100%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">My Skills</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="skill-category-card glass-card">
+            <div class="skill-cat-header">
+              <i data-lucide="terminal"></i>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skills-list">
+              <li>
+                <div class="skill-name">Java</div>
+                <div class="progress-bar-container"><div class="progress-bar" style="width: 85%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-name">Python</div>
+                <div class="progress-bar-container"><div class="progress-bar" style="width: 80%;"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Web Development -->
+          <div class="skill-category-card glass-card">
+            <div class="skill-cat-header">
+              <i data-lucide="globe"></i>
+              <h3>Web Development</h3>
+            </div>
+            <ul class="skills-list">
+              <li>
+                <div class="skill-name">HTML & CSS</div>
+                <div class="progress-bar-container"><div class="progress-bar" style="width: 90%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-name">JavaScript</div>
+                <div class="progress-bar-container"><div class="progress-bar" style="width: 75%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-name">Django & Flask</div>
+                <div class="progress-bar-container"><div class="progress-bar" style="width: 80%;"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Database -->
+          <div class="skill-category-card glass-card">
+            <div class="skill-cat-header">
+              <i data-lucide="database"></i>
+              <h3>Databases</h3>
+            </div>
+            <ul class="skills-list">
+              <li>
+                <div class="skill-name">SQL</div>
+                <div class="progress-bar-container"><div class="progress-bar" style="width: 80%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-name">MySQL</div>
+                <div class="progress-bar-container"><div class="progress-bar" style="width: 80%;"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="skill-category-card glass-card">
+            <div class="skill-cat-header">
+              <i data-lucide="users"></i>
+              <h3>Professional Skills</h3>
+            </div>
+            <div class="soft-skills-tags">
+              <span class="skill-tag">Leadership</span>
+              <span class="skill-tag">Communication</span>
+              <span class="skill-tag">Time Management</span>
+              <span class="skill-tag">Teamwork</span>
+              <span class="skill-tag">Adaptability</span>
+              <span class="skill-tag">Problem Solving</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card glass-card">
+            <div class="project-card-header">
+              <div class="project-icon-badge">
+                <i data-lucide="file-text"></i>
+              </div>
+              <h3 class="project-card-title">AI Based Resume Analyzer</h3>
+              <span class="project-timeline-tag">2025 - 2026</span>
+            </div>
+            <div class="project-card-body">
+              <p class="project-description">
+                Developed an AI-powered resume parsing and analysis system. The tool extracts candidate information from uploaded documents, recommends matching career roles, and provides personalized suggestions to improve content structure.
+              </p>
+              <div class="tech-stack-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">NLP</span>
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">MySQL</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <button class="btn-card-more" onclick="openProjectModal('resume-analyzer')">
+                Learn More <i data-lucide="chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card glass-card">
+            <div class="project-card-header">
+              <div class="project-icon-badge">
+                <i data-lucide="home"></i>
+              </div>
+              <h3 class="project-card-title">Apartment Management System</h3>
+              <span class="project-timeline-tag">2024 - 2025</span>
+            </div>
+            <div class="project-card-body">
+              <p class="project-description">
+                A web application built to streamline operations in residential complexes. Implemented full role-based access control (Admin, Landlord, Tenant), automated rent records tracking, maintenance complaint flows, and instant notifications.
+              </p>
+              <div class="tech-stack-tags">
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">CSS Grid</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <button class="btn-card-more" onclick="openProjectModal('apartment-system')">
+                Learn More <i data-lucide="chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card glass-card">
+            <div class="project-card-header">
+              <div class="project-icon-badge">
+                <i data-lucide="activity"></i>
+              </div>
+              <h3 class="project-card-title">Baby Heart Rate Monitor</h3>
+              <span class="project-timeline-tag">2023 - 2024</span>
+            </div>
+            <div class="project-card-body">
+              <p class="project-description">
+                An IoT-based health monitoring system that records heart rate values during pregnancy. It uses heart rate sensors and microcontrollers to calculate vital parameters in real-time, displays metrics on an LCD screen, and logs records in a central database.
+              </p>
+              <div class="tech-stack-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Hardware / IoT</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <button class="btn-card-more" onclick="openProjectModal('baby-monitor')">
+                Learn More <i data-lucide="chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Exposure & Certifications -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Experience & Achievements</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Left Column: Internship and Industrial Exposure -->
+          <div class="exp-column">
+            <h3 class="column-title"><i data-lucide="briefcase"></i> Internships & Exposure</h3>
+            
+            <!-- Internship Card -->
+            <div class="experience-detail-card glass-card">
+              <div class="exp-detail-header">
+                <div>
+                  <h4 class="exp-role">Web Application Development Intern</h4>
+                  <p class="exp-company">Skyline Info Technology</p>
+                </div>
+                <span class="exp-duration">06/2025</span>
+              </div>
+              <ul class="exp-achievements-list">
+                <li>Developed and maintained responsive web applications using HTML, CSS, and JavaScript.</li>
+                <li>Designed engaging and interactive user interfaces focusing on visual details and usability.</li>
+                <li>Assisted in backend development, API integration, and relational database management using SQL.</li>
+                <li>Collaborated closely with development teams to test, debug, and optimize application code.</li>
+              </ul>
+            </div>
+
+            <!-- Industrial Exposure Card -->
+            <div class="experience-detail-card glass-card">
+              <h4 class="exp-role">Technical & Industrial Exposure</h4>
+              <ul class="exp-exposure-list">
+                <li>
+                  <i data-lucide="award" class="bullet-icon"></i>
+                  <div>
+                    <strong>Tech Quiz at Symposium PINNACLE 2K24</strong>
+                    <span>Actively participated and tested knowledge in a national level technical symposium.</span>
+                  </div>
+                </li>
+                <li>
+                  <i data-lucide="presentation" class="bullet-icon"></i>
+                  <div>
+                    <strong>Paper Presentation at Ramakrishna Tech</strong>
+                    <span>Presented a research paper on <em>"Automatic Traffic Sign Detection"</em>.</span>
+                  </div>
+                </li>
+                <li>
+                  <i data-lucide="calendar" class="bullet-icon"></i>
+                  <div>
+                    <strong>Technical Events during DHRUVA 2024</strong>
+                    <span>Participated in multiple competitive technical challenges held by Karpagam College of Engineering.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Column: Certifications -->
+          <div class="certifications-column">
+            <h3 class="column-title"><i data-lucide="award"></i> Certifications</h3>
+            
+            <div class="certifications-grid">
+              <div class="cert-card glass-card">
+                <i data-lucide="cpu" class="cert-icon"></i>
+                <div class="cert-details">
+                  <h4>Cloud Computing</h4>
+                  <p class="cert-issuer">NPTEL | 2025</p>
+                </div>
+              </div>
+
+              <div class="cert-card glass-card">
+                <i data-lucide="binary" class="cert-icon"></i>
+                <div class="cert-details">
+                  <h4>Data Analysis with Python</h4>
+                  <p class="cert-issuer">NPTEL | 2025</p>
+                </div>
+              </div>
+
+              <div class="cert-card glass-card">
+                <i data-lucide="sparkles" class="cert-icon"></i>
+                <div class="cert-details">
+                  <h4>Prompt Engineering for Everyone</h4>
+                  <p class="cert-issuer">NPTEL | 2026</p>
+                </div>
+              </div>
+
+              <div class="cert-card glass-card">
+                <i data-lucide="shield" class="cert-icon"></i>
+                <div class="cert-details">
+                  <h4>Responsible and Safe AI Systems</h4>
+                  <p class="cert-issuer">Coursera / NPTEL</p>
+                </div>
+              </div>
+
+              <div class="cert-card glass-card">
+                <i data-lucide="wifi" class="cert-icon"></i>
+                <div class="cert-details">
+                  <h4>Introduction to Internet of Things (Elite)</h4>
+                  <p class="cert-issuer">NPTEL | 2024</p>
+                </div>
+              </div>
+
+              <div class="cert-card glass-card">
+                <i data-lucide="sun-medium" class="cert-icon"></i>
+                <div class="cert-details">
+                  <h4>Renewable Energy Technology</h4>
+                  <p class="cert-issuer">Coursera</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Contact Info -->
+          <div class="contact-info-panel glass-card">
+            <h3 class="panel-title">Let's build something great</h3>
+            <p class="panel-desc">
+              I am open to full-time roles, freelance projects, and collaborations. Feel free to reach out with any inquiries, questions, or just to say hi!
+            </p>
+            
+            <div class="contact-cards-container">
+              <a href="mailto:darshanr4541@gmail.com" class="contact-detail-row glass-card">
+                <div class="detail-icon-box">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-heading">Email Me</span>
+                  <span class="detail-content">darshanr4541@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="tel:9363092569" class="contact-detail-row glass-card">
+                <div class="detail-icon-box">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-heading">Call Me</span>
+                  <span class="detail-content">+91 9363092569</span>
+                </div>
+              </a>
+
+              <div class="contact-detail-row glass-card">
+                <div class="detail-icon-box">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-heading">Location</span>
+                  <span class="detail-content">Coimbatore, Tamil Nadu, India</span>
+                </div>
+              </div>
+
+              <a href="https://www.linkedin.com/in/darshan-r-b15450289/" target="_blank" rel="noopener noreferrer" class="contact-detail-row glass-card">
+                <div class="detail-icon-box">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-heading">LinkedIn</span>
+                  <span class="detail-content">darshan-r-b15450289</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/DarshanR8541" target="_blank" rel="noopener noreferrer" class="contact-detail-row glass-card">
+                <div class="detail-icon-box">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-heading">GitHub</span>
+                  <span class="detail-content">DarshanR8541</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-panel glass-card">
+            <form id="contact-form" class="contact-form">
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="form-name">Your Name</label>
+                  <input type="text" id="form-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Your Email</label>
+                  <input type="email" id="form-email" required placeholder="john@example.com">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" required placeholder="How can I help you?">
+              </div>
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" rows="5" required placeholder="Write your message here..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+            </form>
+            <div id="form-status-msg" class="status-msg-box hide"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-overlay hide">
+    <div class="modal-content glass-card">
+      <button class="modal-close" onclick="closeProjectModal()">
+        <i data-lucide="x"></i>
+      </button>
+      <div id="modal-project-details">
+        <!-- Dynamically loaded content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 Darshan R. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/DarshanR8541" target="_blank" rel="noopener noreferrer" title="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
+        <a href="https://www.linkedin.com/in/darshan-r-b15450289/" target="_blank" rel="noopener noreferrer" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="mailto:darshanr4541@gmail.com" title="Email"><i data-lucide="mail"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="scroll-to-top" class="scroll-to-top-btn" aria-label="Scroll to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
